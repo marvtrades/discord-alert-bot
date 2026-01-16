@@ -1,0 +1,12 @@
+import requests
+import time
+
+WEBHOOK_URL = "https://discord.com/api/webhooks/1461827233868943565/wY9soyOlRlrIDciv4hpEw9Q-WUqKNUC_DUwf6KF2WNB2erISyVd53D3GjcVo89TVTHdM"
+
+def send(msg):
+    requests.post(WEBHOOK_URL, json={"content": msg})
+
+send("✅ Discord bot started")
+
+while True:
+    time.sleep(3600)
